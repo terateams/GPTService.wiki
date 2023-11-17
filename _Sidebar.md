@@ -8,7 +8,7 @@ User Guide
 ==========================================================
 
 - [QuickStart](quickstart)
-- [Api Documents](Api-Documents)
+- [API Documents](Api-Documents)
 
 
 Related links
